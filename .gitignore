@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# Python
+RAG/venv/
+RAG/__pycache__/
+RAG/**/__pycache__/
+RAG/db/
+*.pyc
+
+# Java
+equity-rag/backend/target/
+equity-rag/.metadata/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+**/.env
+!**/.env.example
